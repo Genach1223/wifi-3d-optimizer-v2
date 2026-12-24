@@ -31,4 +31,3 @@ It does not replace professional RF design, on-site measurements, or network per
 ## Copyright
 
 Copyright (c) 2026 Genach1223. All Rights Reserved.
-# wifi-3d-optimizer-v2
